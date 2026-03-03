@@ -1,4 +1,4 @@
-👋 Olá, eu sou [Lailson]
+👋 Olá, eu sou Lailson
 
 🎓 Estudante de Ciência da Computação
 💻 Desenvolvedor em formação (Fullstack & Segurança)
@@ -52,9 +52,9 @@ Conquistar minha primeira oportunidade como desenvolvedor, contribuindo com orga
 
 📫 Contato
 
-LinkedIn: [(https://www.linkedin.com/in/lailson-rodrigues-59b569252/)]
+LinkedIn: (https://www.linkedin.com/in/lailson-rodrigues-59b569252/)
 
-Email: [(https://www.linkedin.com/in/lailson-rodrigues-59b569252/)]
+Email: (https://www.linkedin.com/in/lailson-rodrigues-59b569252/)
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Fullstack-blue" />

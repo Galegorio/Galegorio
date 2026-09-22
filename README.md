@@ -121,10 +121,15 @@ Projetos desenvolvidos utilizando **React Native e Firebase**, explorando desenv
 
 ## 📊 GitHub Stats
 
-<p>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Galegorio&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galegorio&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=Galegorio&show_icons=true&theme=tokyonight&hide_border=true"
+  alt="GitHub Stats"
+/>
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galegorio&layout=compact&theme=tokyonight&hide_border=true"
+  alt="Top Languages"
+/>
 
 ---
 
